@@ -1,8 +1,12 @@
+<div align="center">
+  <img src="images/621919029838504373.webp" width="100%" alt="Profile banner" />
+</div>
 <p align="center">
-  <img src="koi/koi.gif" width="200" alt="My koi" />
+  <img src="koi/koi.gif" width="400" alt="My koi" />
 </p>
 
 ## My Contribution Graph
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmadhss9/ahmadhss9/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmadhss9/ahmadhss9/output/pacman-contribution-graph.svg">
