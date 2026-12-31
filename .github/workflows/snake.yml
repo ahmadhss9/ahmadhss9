@@ -16,6 +16,9 @@ jobs:
     timeout-minutes: 20
 
     steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: generate contribution graph SVGs
         uses: abozanona/pacman-contribution-graph@main
         with:
@@ -36,6 +39,9 @@ jobs:
             fs.writeFileSync(file, svg.replace(/<\/svg>\s*$/, shine + '</svg>'));
           }
           NODE
+
+      - name: Add falling stars behind the grid
+        run: node sky.cjs graph
 
       - name: push SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0

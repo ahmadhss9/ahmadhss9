@@ -1,13 +1,7 @@
 <div align="center">
-  <img src="images/profile.svg" width="384" alt="Ahmad Hassan - Software Engineer and AI Engineer" />
-  <p>
-    <a href="https://github.com/ahmadhss9"><img src="images/avatar.svg" width="32" alt="GitHub profile" /></a>
-    &nbsp;&nbsp;&nbsp;&nbsp;
-    <a href="https://github.com/ahmadhss9?tab=repositories"><img src="images/controller.svg" width="36" alt="Repositories" /></a>
-    &nbsp;&nbsp;&nbsp;&nbsp;
-    <a href="https://github.com/ahmadhss9?tab=stars"><img src="images/star.svg" width="32" alt="Starred repositories" /></a>
-  </p>
-  <img src="images/divider.svg" width="840" alt="" />
+  <img src="images/banner.svg" width="100%" alt="Ahmad Hassan - Software Engineer and AI Engineer" /><br/>
+  <img src="images/left.svg" width="40%" alt="" /><a href="https://github.com/ahmadhss9"><img src="images/avatar-sky.svg" width="6%" alt="GitHub profile" /></a><a href="https://github.com/ahmadhss9?tab=repositories"><img src="images/controller-sky.svg" width="8%" alt="Repositories" /></a><a href="https://github.com/ahmadhss9?tab=stars"><img src="images/star-sky.svg" width="6%" alt="Starred repositories" /></a><img src="images/right.svg" width="40%" alt="" /><br/>
+  <img src="images/horizon.svg" width="100%" alt="" />
 </div>
 
 <picture>
