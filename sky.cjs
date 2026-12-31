@@ -2,7 +2,7 @@ function cosmos() {
   const drift = (dx,dy,duration) => `<animateTransform attributeName="transform" type="translate" values="0 0;${dx} ${dy};0 0" keyTimes="0;.5;1" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1" dur="${duration}s" repeatCount="indefinite"/>`;
   let scene = '<defs>';
   for (const [id,color] of Object.entries({violet:'#8640ff',rose:'#f054cb',blue:'#2584ff',aqua:'#36eceb'})) {
-    scene += `<radialGradient id="mist-${id}"><stop stop-color="${color}" stop-opacity=".34"/><stop offset=".46" stop-color="${color}" stop-opacity=".16"/><stop offset="1" stop-color="${color}" stop-opacity="0"/></radialGradient>`;
+    scene += `<radialGradient id="mist-${id}"><stop stop-color="${color}" stop-opacity=".14"/><stop offset=".46" stop-color="${color}" stop-opacity=".055"/><stop offset="1" stop-color="${color}" stop-opacity="0"/></radialGradient>`;
   }
   scene += `<radialGradient id="nightfall" cx=".22" cy=".19" r=".82">
     <stop stop-color="#fff" stop-opacity=".32"/><stop offset=".32" stop-color="#254e92" stop-opacity="0"/>
@@ -48,7 +48,7 @@ const fs = require('node:fs');
 function sky(x, y, scale = 1) {
   let seed = 4981;
   const random = n => (seed = seed * 16807 % 2147483647) % n;
-  let layer = `<g id="sky" pointer-events="none" transform="scale(${scale}) translate(${-x} ${-y})">
+  let layer = `<rect width="100%" height="100%" fill="#000"/><g id="sky" pointer-events="none" transform="scale(${scale}) translate(${-x} ${-y})">
   <defs>
     <g id="meteor"><path d="M-1 0L9 -24L1 0Z" fill="#53baff" opacity=".68"/><path d="M0 -5L1 -1L4 0L1 1L0 5L-1 1L-4 0L-1 -1Z" fill="#91dfff"/></g>
     <g id="rock"><path d="M-8 -2L-4 -8L4 -7L9 -2L6 5L1 8L-7 5Z" fill="#584979" stroke="#bba6ef"/><path d="M-8 -2L-4 -8L4 -7L-4 1ZM0 5L6 0L6 5L1 8Z" fill="#958ac5"/><circle cx="2" cy="-2" r="2.6" fill="#332e56"/></g>
