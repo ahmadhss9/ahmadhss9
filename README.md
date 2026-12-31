@@ -7,10 +7,8 @@
     &nbsp;&nbsp;&nbsp;&nbsp;
     <a href="https://github.com/ahmadhss9?tab=stars"><img src="images/star.svg" width="32" alt="Starred repositories" /></a>
   </p>
-  <img src="images/terminal.svg" width="720" alt="" />
+  <img src="images/divider.svg" width="840" alt="" />
 </div>
-
-## My Contribution Graph
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmadhss9/ahmadhss9/output/pacman-contribution-graph-dark.svg">
