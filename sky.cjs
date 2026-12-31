@@ -73,7 +73,7 @@ if (process.argv[2] === 'graph') {
     const svg=fs.readFileSync(file,'utf8')
       .replace(/<rect width="100%" height="100%"[^>]*\/>/, rect=>rect+sky(0,210,1166/840));
     if (!svg.includes('id="sky"')) throw Error('Missing graph background');
-    fs.writeFileSync(file,svg);
+    fs.writeFileSync(file,require('./fruit.cjs')(svg));
   }
 } else {
   const read = name => fs.readFileSync('images/'+name+'.svg','utf8');
