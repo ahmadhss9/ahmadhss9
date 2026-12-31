@@ -7,8 +7,8 @@
     &nbsp;&nbsp;&nbsp;&nbsp;
     <a href="https://github.com/ahmadhss9?tab=stars"><img src="images/star.svg" width="32" alt="Starred repositories" /></a>
   </p>
+  <img src="images/terminal.svg" width="720" alt="" />
 </div>
-
 
 ## My Contribution Graph
 

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 64" width="720" height="64">
+  <defs>
+    <linearGradient id="fade">
+      <stop stop-color="#e99b26" stop-opacity="0"/>
+      <stop offset="1" stop-color="#e99b26" stop-opacity=".8"/>
+    </linearGradient>
+    <g id="side">
+      <path fill="url(#fade)" d="M0 31h268v2H0z"/>
+      <path fill="#e99b26" d="M278 30h4v4h-4zm14 0h4v4h-4z"/>
+      <path fill="#f7b438" d="M314 22h4v6h4v2h4v4h-4v2h-4v6h-4v-6h-4v-2h-4v-4h4v-2h4z"/>
+    </g>
+  </defs>
+  <use href="#side"/>
+  <use href="#side" transform="translate(720 0) scale(-1 1)"/>
+  <g shape-rendering="crispEdges">
+    <path fill="#e99b26" d="M340 12h40v4h4v28h-4v4h-16v4h8v4h-24v-4h8v-4h-16v-4h-4V16h4z"/>
+    <path fill="#201c19" d="M340 16h40v28h-40z"/>
+    <path fill="#ffd175" d="M348 22h4v4h4v3h4v3h-4v3h-4v4h-4v-4h4v-3h4v-3h-4v-3h-4z"/>
+    <path fill="#ffd175" d="M362 36h10v3h-10z">
+      <animate attributeName="opacity" values="1;.2" keyTimes="0;.6" calcMode="discrete" dur="1.4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>
