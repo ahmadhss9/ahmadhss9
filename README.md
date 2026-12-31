@@ -1,9 +1,14 @@
 <div align="center">
-  <img src="images/621919029838504373.webp" width="100%" alt="Profile banner" />
+  <img src="images/profile.svg" width="460" alt="Ahmad Hassan - @ahmadhss9" />
+  <p>
+    <a href="https://github.com/ahmadhss9"><img src="images/avatar.svg" width="32" alt="GitHub profile" /></a>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    <a href="https://github.com/ahmadhss9?tab=repositories"><img src="images/controller.svg" width="36" alt="Repositories" /></a>
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    <a href="https://github.com/ahmadhss9?tab=stars"><img src="images/star.svg" width="32" alt="Starred repositories" /></a>
+  </p>
 </div>
-<p align="center">
-  <img src="koi/koi.gif" width="400" alt="My koi" />
-</p>
+
 
 ## My Contribution Graph
 

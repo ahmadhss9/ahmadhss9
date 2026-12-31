@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="168" viewBox="0 0 680 168">
+ <defs>
+  <linearGradient id="gold" x1="0" x2="1" y1="0" y2=".25" spreadMethod="repeat">
+   <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="1.125 0" dur="6s" repeatCount="indefinite"/>
+   <stop stop-color="#e69522"/><stop offset=".38" stop-color="#ffbe40"/><stop offset=".49" stop-color="#fff4bf"/><stop offset=".6" stop-color="#ffbe40"/><stop offset="1" stop-color="#e69522"/>
+  </linearGradient>
+  <clipPath id="typing"><rect x="259" y="112" width="162" height="40"><animate attributeName="width" calcMode="discrete" values="0;16;32;48;64;80;96;112;128;144;162;162;162;162;162;162;162;162;162;162;162;162;162;162" dur="4s" repeatCount="indefinite"/></rect></clipPath>
+ </defs>
+ <text x="340" y="89" text-anchor="middle" fill="url(#gold)" font-family="Georgia,serif" font-weight="bold" font-size="76">Ahmad Hassan</text>
+ <g fill="#eaa029">
+  <path d="M41 64h13l6-16 5 16h13l-13 5-5 17-6-17zm561 0h13l6-16 5 16h13l-13 5-5 17-6-17z"/>
+  <text x="260" y="140" font-family="monospace" font-size="24" textLength="160" lengthAdjust="spacingAndGlyphs" clip-path="url(#typing)">@ahmadhss9</text>
+  <path d="M176 131h62v2h-62zm266 0h62v2h-62z" opacity=".6"/>
+ </g>
+</svg>
