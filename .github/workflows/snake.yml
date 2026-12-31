@@ -22,6 +22,21 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           games: 'pacman'
 
+      - name: Apply neon palette and light sweep
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          for (const dark of [false, true]) {
+            const file = 'dist/pacman-contribution-graph' + (dark ? '-dark' : '') + '.svg';
+            const from = dark ? '0d1117 161b22 0e4429 006d32 26a641 39d353 8b949e' : 'ffffff ebedf0 9be9a8 40c463 30a14e 216e39 57606a';
+            const to = (dark ? '090d20 191f3c 464096 905aff f453cb 54faff bfbaff' : 'f8f8ff e3e5fa 91dfff 5285fa 8a40df bf147e 504688').split(' ');
+            const colors = new Map(from.split(' ').map((hex, i) => ['#'+hex, '#'+to[i]]));
+            const shine = '<defs><linearGradient id="sweep"><stop stop-color="#53eeff" stop-opacity="0"/><stop offset=".5" stop-color="#a2faff" stop-opacity=".14"/><stop offset="1" stop-color="#bb7fff" stop-opacity="0"/></linearGradient></defs><rect x="-20%" width="20%" height="100%" fill="url(#sweep)" pointer-events="none"><animate attributeName="x" values="-20%;100%;100%" keyTimes="0;.55;1" dur="9s" repeatCount="indefinite"/></rect>';
+            const svg = fs.readFileSync(file,'utf8').replace(/#[0-9a-f]{6}\b/gi, hex => colors.get(hex.toLowerCase()) || hex);
+            fs.writeFileSync(file, svg.replace(/<\/svg>\s*$/, shine + '</svg>'));
+          }
+          NODE
+
       - name: push SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:

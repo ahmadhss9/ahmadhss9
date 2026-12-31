@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path fill="none" stroke="#eaa029" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M10 8h12q5 0 6 7l2 9q-1 6-8-2H10q-7 8-8 2l2-9q1-7 6-7ZM8 15h6m-3-3v6m9-2h.3m3-3h.3"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 36 36"><defs><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.4"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="flash" gradientUnits="userSpaceOnUse" x1="-10" x2="10" y2="6" spreadMethod="pad">
+<stop stop-color="#9273ff"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#9273ff"/>
+<animateTransform attributeName="gradientTransform" type="translate" values="-16 0;48 0;48 0" keyTimes="0;.32;1" begin="-2.65s" dur="4s" repeatCount="indefinite"/>
+</linearGradient></defs>
+<path filter="url(#glow)" fill="none" stroke="url(#flash)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M10 8h12q5 0 6 7l2 9q-1 6-8-2H10q-7 8-8 2l2-9q1-7 6-7ZM8 15h6m-3-3v6m9-2h.3m3-3h.3"/></svg>

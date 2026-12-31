@@ -1,17 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="42" viewBox="0 0 840 42">
-  <defs>
-    <linearGradient id="gold">
-      <stop stop-color="#ce8728" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#d89636"/>
-      <stop offset="1" stop-color="#f4ba58"/>
+  <defs><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.4"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="laser">
+      <stop stop-color="#00caff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#20c5ff"/>
+      <stop offset="1" stop-color="#ae69ff"/>
     </linearGradient>
-    <g id="wing" fill="none" stroke="url(#gold)" stroke-width="1.4">
+    <g id="wing" fill="none" stroke="url(#laser)" stroke-width="1.4">
       <path d="M0 21H365L378 14H391L402 21L391 28H378L365 21"/>
       <path d="M192 16H360L372 10H388M192 26H360L372 32H388" opacity=".55"/>
+      <circle r="2" cy="21" fill="#bcffff" stroke="none">
+        <animate attributeName="cx" values="365;0;0" keyTimes="0;.6;1" dur="3s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.1;.6;1" dur="3s" repeatCount="indefinite"/>
+      </circle>
     </g>
   </defs>
+  <g filter="url(#glow)">
   <use href="#wing"/>
   <use href="#wing" transform="translate(840 0) scale(-1 1)"/>
-  <path d="M402 21L420 5L438 21L420 37Z" fill="none" stroke="#e5a23d" stroke-width="1.5"/>
-  <path d="M413 21L420 12L427 21L420 30Z" fill="#edac43"/>
+  <path d="M402 21L420 5L438 21L420 37Z" fill="none" stroke="#ab73ff" stroke-width="1.5"/>
+  <path d="M413 21L420 12L427 21L420 30Z" fill="#fc49c9"/>
+  </g>
 </svg>
