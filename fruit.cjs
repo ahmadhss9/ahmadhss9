@@ -1,17 +1,17 @@
 // Keep the graph's original eat and respawn timing for each active cell.
 const fruits = {
-  '#24ad90': ['apple', ['#c1f68a','#78c657','#428543'], [
-    '......ggg.', '....s.gg..', '..bbbabb..', '.bwaaaaab.',
-    '.bwaaaaab.', '.baaaaaab.', '.cbaaaabb.', '..cbaabb..', '..ccbbbc..', '...cc.cc..']],
+  '#24ad90': ['berry', ['#ff487d','#ed1754','#ad1049'], [
+    '....g.....','..gggggg..','.bbggggbb.','baawaaaaab','bayaayaabb',
+    '.aaayaaab.', '.byaaaybb.','..baaybb..','...babb...','....cc....']],
   '#9d56ff': ['cherry', ['#ff355b','#cd154b','#850f47'], [
     '.....gggg.', '....ggg...', '...g..g...', '..g....g..', '.aaa...g..',
     'awaaa.aaa.', 'aaabbawaaa','cbbbcaaabb','.ccc.cbbbc','......ccc.']],
   '#ff42c8': ['mango', ['#ffd542','#ff9416','#df561c'], [
     '..ggggs...', '...gg.s...', '....aaaa..', '...awaaab.', '...awaaab.',
     '...aaaabb.', '..aaaabbb.', '.aaabbbc..', '.abbbcc...', '..ccc.....']],
-  '#54faff': ['berry', ['#ff487d','#ed1754','#ad1049'], [
-    '....g.....','..gggggg..','.bbggggbb.','baawaaaaab','bayaayaabb',
-    '.aaayaaab.', '.byaaaybb.','..baaybb..','...babb...','....cc....']]
+  '#54faff': ['pineapple', ['#ffe945','#ffae16','#ce6c0c'], [
+    '..g.gg.g..','..gggggg..','...gggg...','...baab...','..abyaba..',
+    '..yabyab..','..abyaba..','..baybac..','..cbabac..','...cbbc...']]
 };
 function fruitGrid(svg) {
   let defs = '<defs>';
