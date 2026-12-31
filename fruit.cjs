@@ -39,3 +39,23 @@ function fruitGrid(svg) {
       });
 }
 module.exports = fruitGrid;
+
+function addLegend(svg, total) {
+  if (!/^\d+$/.test(total)) throw Error('Missing GitHub contribution total');
+  const count = Number(total).toLocaleString('en-US');
+  const icons = Object.values(fruits).map(([id], i) =>
+    `<use href="#fruit-${id}" x="${952 + i * 33}" y="13"/>`).join('');
+  // Keep the original graph viewport so its percentage-based animation is unchanged.
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1166" height="234" viewBox="0 0 1166 234">
+  ${svg}
+  <g transform="translate(0 184)" font-family="monospace" font-size="19" fill="#c4c5ee">
+    <rect width="1166" height="50" fill="#000"/>
+    <text x="12" y="30"><tspan fill="#54faff" font-weight="bold">${count}</tspan> contributions in the last year</text>
+    <text x="872" y="30">Less</text>
+    <rect x="919" y="13" width="20" height="20" rx="5" fill="#191f3c"/>
+    ${icons}
+    <text x="1088" y="30">More</text>
+  </g>
+</svg>`;
+}
+module.exports.addLegend = addLegend;

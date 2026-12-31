@@ -41,7 +41,22 @@ jobs:
           }
           NODE
 
-      - name: Add falling stars behind the grid
+      - name: Read the profile's rolling annual contribution total
+        id: calendar
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { user } = await github.graphql(`
+              query($login: String!) {
+                user(login: $login) {
+                  contributionsCollection { contributionCalendar { totalContributions } }
+                }
+              }`, { login: context.repo.owner });
+            return user.contributionsCollection.contributionCalendar.totalContributions;
+
+      - name: Add the sky, pixel fruits and contribution legend
+        env:
+          CONTRIBUTIONS: ${{ steps.calendar.outputs.result }}
         run: node sky.cjs graph
 
       - name: push SVGs to the output branch
