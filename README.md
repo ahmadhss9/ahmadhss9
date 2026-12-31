@@ -7,7 +7,7 @@
     &nbsp;&nbsp;&nbsp;&nbsp;
     <a href="https://github.com/ahmadhss9?tab=stars"><img src="images/star.svg" width="32" alt="Starred repositories" /></a>
   </p>
-  <img src="images/starflight.gif" width="840" alt="Neon spaceship firing twin lasers" />
+  <img src="images/divider.svg" width="840" alt="" />
 </div>
 
 <picture>
