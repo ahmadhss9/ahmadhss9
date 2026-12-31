@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="images/profile.svg" width="460" alt="Ahmad Hassan - @ahmadhss9" />
+  <img src="images/profile.svg" width="384" alt="Ahmad Hassan - Software Engineer and AI Engineer" />
   <p>
     <a href="https://github.com/ahmadhss9"><img src="images/avatar.svg" width="32" alt="GitHub profile" /></a>
     &nbsp;&nbsp;&nbsp;&nbsp;
