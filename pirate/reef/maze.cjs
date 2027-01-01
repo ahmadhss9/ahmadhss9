@@ -12,5 +12,5 @@ for(const cell of route) {
     walls.push({cell,next,d:step===1?`M${x+11} ${y-11}v22`:`M${x-11} ${y+11}h22`});
   }
 }
-const markup=`<g fill="none" stroke-linecap="round"><path id="reef" d="${walls.map(w=>w.d).join('')}" stroke="#054269" stroke-width="5"/><path d="${walls.map(w=>w.d).join('')}" stroke="#53b6c9" stroke-width="1.4"/></g>`;
+const markup=`<g fill="none" stroke-linecap="round"><path id="reef" d="${walls.map(w=>w.d).join('')}" stroke="#054269" stroke-width="5"/><path d="${walls.map(w=>w.d).join('')}" stroke="#b4ecfe" stroke-width="1.8"/></g>`;
 module.exports={walls,markup};
