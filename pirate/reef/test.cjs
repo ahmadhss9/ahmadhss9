@@ -1,7 +1,7 @@
 const assert=require('node:assert/strict');
 const {route,xy}=require('./route.cjs');
 const {walls}=require('./maze.cjs');
-const {body}=require('./eel.cjs');
+const {body}=require('./snake.cjs');
 assert.equal(route.length,371);
 assert.equal(new Set(route).size,371);
 for(let i=1;i<route.length;i++){

@@ -1,5 +1,5 @@
 const {xy,route}=require('./route.cjs');
-const {duration}=require('./eel.cjs');
+const {duration}=require('./snake.cjs');
 const colors=['#4085ab','#75fbba','#ffe26a','#ff9976','#ff64cd'];
 module.exports=(points,months)=>`<defs>
 <linearGradient id="depths" x2="0" y2="1"><stop stop-color="#031c38"/><stop offset=".45" stop-color="#043b5a"/><stop offset="1" stop-color="#010f24"/></linearGradient>

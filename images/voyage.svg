@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="378" viewBox="0 0 1200 378">
 <title>Ahmad Hassan | Software Engineer and AI Engineer</title>
+<g transform="scale(1 .556)">
 <defs>
 <linearGradient id="dusk" x2="0" y2="1">
  <stop stop-color="#05172f"/><stop offset=".48" stop-color="#145885"/><stop offset=".72" stop-color="#80def6"/><stop offset="1" stop-color="#0a4b72"/>
@@ -8,10 +9,10 @@
 </defs>
 <rect width="1200" height="680" fill="url(#dusk)"/>
 <circle cx="0" cy="14" r="0.5" fill="#ccfaff" opacity=".66"/><circle cx="523" cy="45" r="0.86" fill="#ccfaff" opacity=".66"/><circle cx="1046" cy="138" r="1.22" fill="#ccfaff" opacity=".66"/><circle cx="369" cy="293" r="1.58" fill="#ccfaff" opacity=".66"/><circle cx="892" cy="185" r="0.5" fill="#ccfaff" opacity=".66"/><circle cx="215" cy="139" r="0.86" fill="#ccfaff" opacity=".66"/><circle cx="738" cy="155" r="1.22" fill="#ccfaff" opacity=".66"/><circle cx="61" cy="233" r="1.58" fill="#ccfaff" opacity=".66"/><circle cx="584" cy="48" r="0.5" fill="#ccfaff" opacity=".66"/><circle cx="1107" cy="250" r="0.86" fill="#ccfaff" opacity=".66"/><circle cx="430" cy="189" r="1.22" fill="#ccfaff" opacity=".66"/><circle cx="953" cy="190" r="1.58" fill="#ccfaff" opacity=".66"/><circle cx="276" cy="253" r="0.5" fill="#ccfaff" opacity=".66"/><circle cx="799" cy="53" r="0.86" fill="#ccfaff" opacity=".66"/><circle cx="122" cy="240" r="1.22" fill="#ccfaff" opacity=".66"/><circle cx="645" cy="164" r="1.58" fill="#ccfaff" opacity=".66"/><circle cx="1168" cy="150" r="0.5" fill="#ccfaff" opacity=".66"/><circle cx="491" cy="198" r="0.86" fill="#ccfaff" opacity=".66"/><circle cx="1014" cy="308" r="1.22" fill="#ccfaff" opacity=".66"/><circle cx="337" cy="155" r="1.58" fill="#ccfaff" opacity=".66"/><circle cx="860" cy="64" r="0.5" fill="#ccfaff" opacity=".66"/><circle cx="183" cy="35" r="0.86" fill="#ccfaff" opacity=".66"/><circle cx="706" cy="68" r="1.22" fill="#ccfaff" opacity=".66"/><circle cx="29" cy="163" r="1.58" fill="#ccfaff" opacity=".66"/><circle cx="552" cy="320" r="0.5" fill="#ccfaff" opacity=".66"/><circle cx="1075" cy="214" r="0.86" fill="#ccfaff" opacity=".66"/><circle cx="398" cy="170" r="1.22" fill="#ccfaff" opacity=".66"/><circle cx="921" cy="188" r="1.58" fill="#ccfaff" opacity=".66"/><circle cx="244" cy="268" r="0.5" fill="#ccfaff" opacity=".66"/><circle cx="767" cy="85" r="0.86" fill="#ccfaff" opacity=".66"/><circle cx="90" cy="289" r="1.22" fill="#ccfaff" opacity=".66"/><circle cx="613" cy="230" r="1.58" fill="#ccfaff" opacity=".66"/><circle cx="1136" cy="233" r="0.5" fill="#ccfaff" opacity=".66"/><circle cx="459" cy="298" r="0.86" fill="#ccfaff" opacity=".66"/><circle cx="982" cy="100" r="1.22" fill="#ccfaff" opacity=".66"/><circle cx="305" cy="289" r="1.58" fill="#ccfaff" opacity=".66"/><circle cx="828" cy="215" r="0.5" fill="#ccfaff" opacity=".66"/><circle cx="151" cy="203" r="0.86" fill="#ccfaff" opacity=".66"/><circle cx="674" cy="253" r="1.22" fill="#ccfaff" opacity=".66"/><circle cx="1197" cy="40" r="1.58" fill="#ccfaff" opacity=".66"/><circle cx="520" cy="214" r="0.5" fill="#ccfaff" opacity=".66"/><circle cx="1043" cy="125" r="0.86" fill="#ccfaff" opacity=".66"/><circle cx="366" cy="98" r="1.22" fill="#ccfaff" opacity=".66"/><circle cx="889" cy="133" r="1.58" fill="#ccfaff" opacity=".66"/><circle cx="212" cy="230" r="0.5" fill="#ccfaff" opacity=".66"/><circle cx="735" cy="64" r="0.86" fill="#ccfaff" opacity=".66"/><circle cx="58" cy="285" r="1.22" fill="#ccfaff" opacity=".66"/><circle cx="581" cy="243" r="1.58" fill="#ccfaff" opacity=".66"/><circle cx="1104" cy="263" r="0.5" fill="#ccfaff" opacity=".66"/><circle cx="427" cy="20" r="0.86" fill="#ccfaff" opacity=".66"/><circle cx="950" cy="164" r="1.22" fill="#ccfaff" opacity=".66"/><circle cx="273" cy="45" r="1.58" fill="#ccfaff" opacity=".66"/><circle cx="796" cy="313" r="0.5" fill="#ccfaff" opacity=".66"/><circle cx="119" cy="318" r="0.86" fill="#ccfaff" opacity=".66"/><circle cx="642" cy="60" r="1.22" fill="#ccfaff" opacity=".66"/><circle cx="1165" cy="189" r="1.58" fill="#ccfaff" opacity=".66"/><circle cx="488" cy="55" r="0.5" fill="#ccfaff" opacity=".66"/><circle cx="1011" cy="308" r="0.86" fill="#ccfaff" opacity=".66"/><circle cx="334" cy="298" r="1.22" fill="#ccfaff" opacity=".66"/><circle cx="857" cy="25" r="1.58" fill="#ccfaff" opacity=".66"/><circle cx="180" cy="139" r="0.5" fill="#ccfaff" opacity=".66"/><circle cx="703" cy="315" r="0.86" fill="#ccfaff" opacity=".66"/><circle cx="26" cy="228" r="1.22" fill="#ccfaff" opacity=".66"/><circle cx="549" cy="203" r="1.58" fill="#ccfaff" opacity=".66"/><circle cx="1072" cy="240" r="0.5" fill="#ccfaff" opacity=".66"/><circle cx="395" cy="14" r="0.86" fill="#ccfaff" opacity=".66"/><circle cx="918" cy="175" r="1.22" fill="#ccfaff" opacity=".66"/><circle cx="241" cy="73" r="1.58" fill="#ccfaff" opacity=".66"/><circle cx="764" cy="33" r="0.5" fill="#ccfaff" opacity=".66"/><circle cx="87" cy="55" r="0.86" fill="#ccfaff" opacity=".66"/><circle cx="610" cy="139" r="1.22" fill="#ccfaff" opacity=".66"/><circle cx="1133" cy="285" r="1.58" fill="#ccfaff" opacity=".66"/><circle cx="456" cy="168" r="0.5" fill="#ccfaff" opacity=".66"/><circle cx="979" cy="113" r="0.86" fill="#ccfaff" opacity=".66"/><circle cx="302" cy="120" r="1.22" fill="#ccfaff" opacity=".66"/><circle cx="825" cy="189" r="1.58" fill="#ccfaff" opacity=".66"/><circle cx="148" cy="320" r="0.5" fill="#ccfaff" opacity=".66"/><circle cx="671" cy="188" r="0.86" fill="#ccfaff" opacity=".66"/><circle cx="1194" cy="118" r="1.22" fill="#ccfaff" opacity=".66"/><circle cx="517" cy="110" r="1.58" fill="#ccfaff" opacity=".66"/><circle cx="1040" cy="164" r="0.5" fill="#ccfaff" opacity=".66"/><circle cx="363" cy="280" r="0.86" fill="#ccfaff" opacity=".66"/><circle cx="886" cy="133" r="1.22" fill="#ccfaff" opacity=".66"/><circle cx="209" cy="48" r="1.58" fill="#ccfaff" opacity=".66"/><circle cx="732" cy="25" r="0.5" fill="#ccfaff" opacity=".66"/><circle cx="55" cy="64" r="0.86" fill="#ccfaff" opacity=".66"/><circle cx="578" cy="165" r="1.22" fill="#ccfaff" opacity=".66"/><circle cx="1101" cy="3" r="1.58" fill="#ccfaff" opacity=".66"/><circle cx="424" cy="228" r="0.5" fill="#ccfaff" opacity=".66"/><circle cx="947" cy="190" r="0.86" fill="#ccfaff" opacity=".66"/><circle cx="270" cy="214" r="1.22" fill="#ccfaff" opacity=".66"/><circle cx="793" cy="300" r="1.58" fill="#ccfaff" opacity=".66"/><circle cx="116" cy="123" r="0.5" fill="#ccfaff" opacity=".66"/><circle cx="639" cy="8" r="0.86" fill="#ccfaff" opacity=".66"/><circle cx="1162" cy="280" r="1.22" fill="#ccfaff" opacity=".66"/><circle cx="485" cy="289" r="1.58" fill="#ccfaff" opacity=".66"/><circle cx="1008" cy="35" r="0.5" fill="#ccfaff" opacity=".66"/><circle cx="331" cy="168" r="0.86" fill="#ccfaff" opacity=".66"/><circle cx="854" cy="38" r="1.22" fill="#ccfaff" opacity=".66"/><circle cx="177" cy="295" r="1.58" fill="#ccfaff" opacity=".66"/>
-<circle cx="155" cy="176" r="164" fill="url(#halo)"/>
+<g transform="translate(53 -5) scale(.67 1.2)"><circle cx="155" cy="176" r="164" fill="url(#halo)"/>
 <circle cx="155" cy="176" r="76" fill="#ddfcff"/>
 <path fill="#81c8e2" opacity=".25" d="M98 132q23 14 9 32t18 35q8 34 50 48a75 75 0 0 1-77-115"/>
-<g fill="#498cb2" opacity=".7">
+</g><g fill="#498cb2" opacity=".7">
 <animateTransform attributeName="transform" type="translate" values="-45 0;50 -7;-45 0" dur="34s" repeatCount="indefinite"/>
 <path d="M-100 203Q0 143 70 193Q113 185 136 211L307 223H-100ZM817 201Q899 180 923 163Q953 133 988 151Q1098 33 1300 111V208Z"/>
 <path d="M-150 154L271 164L-150 169M827 228L1260 215V239" opacity=".7"/>
@@ -32,7 +33,8 @@
  <path d="M323 78L291 103L297 109L241 142" stroke="#c8fcff" stroke-width="2" fill="none"/>
  <circle cx="317" cy="85" r="146" fill="url(#halo)" opacity=".54"/>
 </g>
-<path fill="#143b4f" d="M812 442L948 367L1011 387L1072 329L1144 345L1200 302V454Z"/>
+</g>
+<g transform="translate(330 -75) scale(.725)"><path fill="#143b4f" d="M812 442L948 367L1011 387L1072 329L1144 345L1200 302V454Z"/>
 <g transform="translate(995 412) rotate(-22) scale(0.86)">
 <path fill="#422536" stroke="#102539" stroke-width="4" d="M-10 0Q-35 -85 0 -166L6 -166Q-15 -73 13 0Z"/>
 <path d="M-14 -22l16 -4m-21 -16l17 -4m-19 -17l17 -3m-17 -16l14 -2m-12 -16l13 -1m-9 -17l11 -1" stroke="#ae6647" stroke-width="4"/>
@@ -57,7 +59,7 @@
 </g></g>
 <path fill="#07534e" d="M890 427Q897 381 941 404Q972 373 995 398Q1017 352 1078 399Q1110 364 1161 384L1200 356V445Z"/>
 <path fill="#d79251" d="M815 446Q941 405 985 413T1200 398V458Z"/>
-<path fill="#ffdb88" d="M835 443Q940 411 998 416T1200 402V412Q1117 435 1026 427T835 443"/>
+<path fill="#ffdb88" d="M835 443Q940 411 998 416T1200 402V412Q1117 435 1026 427T835 443"/></g>
 <defs>
 <linearGradient id="brass" x2="0" y2="1"><stop stop-color="#fff6c4"/><stop offset=".47" stop-color="#ffcd66"/><stop offset=".55" stop-color="#d58334"/><stop offset="1" stop-color="#ffd278"/></linearGradient>
 <g id="bones" fill="#fff3d3">
@@ -76,12 +78,10 @@
  <use href="#bones" transform="translate(-101 22)"/>
 </g></defs>
 <g stroke="#092137" stroke-width="9" paint-order="stroke" text-anchor="middle">
-<text x="600" y="85" fill="url(#brass)" font-family="Georgia,serif" font-size="78" font-weight="bold" letter-spacing="3">Ahmad Hassan</text>
-<text x="600" y="131" fill="#baf5ff" font-family="monospace" font-size="26" letter-spacing="4" opacity="1">Software Engineer<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.44;.5;.94;1" dur="7s" repeatCount="indefinite"/></text><text x="600" y="131" fill="#baf5ff" font-family="monospace" font-size="26" letter-spacing="4" opacity="0">AI Engineer<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.44;.5;.94;1" dur="7s" repeatCount="indefinite"/></text>
+<text x="652" y="72" fill="url(#brass)" font-family="Georgia,serif" font-size="60" font-weight="bold" letter-spacing="3">Ahmad Hassan</text>
+<text x="600" y="110" fill="#baf5ff" font-family="monospace" font-size="26" letter-spacing="4" opacity="1">Software Engineer<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.44;.5;.94;1" dur="7s" repeatCount="indefinite"/></text><text x="600" y="110" fill="#baf5ff" font-family="monospace" font-size="26" letter-spacing="4" opacity="0">AI Engineer<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.44;.5;.94;1" dur="7s" repeatCount="indefinite"/></text>
 </g>
-<use href="#flag" transform="translate(551 175) rotate(-5) scale(.88)"/>
-<use href="#flag" transform="translate(649 175) rotate(5) scale(-.88 .88)"/>
-<g transform="translate(600 217)">
+<g transform="translate(339 52) scale(.48)">
 <g><animateTransform attributeName="transform" type="rotate" values="-23;32;-23" dur="7s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".42 0 .58 1;.42 0 .58 1"/>
 <g transform="rotate(0)"><path fill="#a55529" stroke="#31182a" stroke-width="3" d="M-4 0L-6 -46L-4 -58Q-11 -78 0 -78Q11 -78 4 -58L6 -46L4 0Z"/><path stroke="#f5b448" stroke-width="3" d="M-6 -59H6M0 -42V-12"/></g><g transform="rotate(45)"><path fill="#a55529" stroke="#31182a" stroke-width="3" d="M-4 0L-6 -46L-4 -58Q-11 -78 0 -78Q11 -78 4 -58L6 -46L4 0Z"/><path stroke="#f5b448" stroke-width="3" d="M-6 -59H6M0 -42V-12"/></g><g transform="rotate(90)"><path fill="#a55529" stroke="#31182a" stroke-width="3" d="M-4 0L-6 -46L-4 -58Q-11 -78 0 -78Q11 -78 4 -58L6 -46L4 0Z"/><path stroke="#f5b448" stroke-width="3" d="M-6 -59H6M0 -42V-12"/></g><g transform="rotate(135)"><path fill="#a55529" stroke="#31182a" stroke-width="3" d="M-4 0L-6 -46L-4 -58Q-11 -78 0 -78Q11 -78 4 -58L6 -46L4 0Z"/><path stroke="#f5b448" stroke-width="3" d="M-6 -59H6M0 -42V-12"/></g><g transform="rotate(180)"><path fill="#a55529" stroke="#31182a" stroke-width="3" d="M-4 0L-6 -46L-4 -58Q-11 -78 0 -78Q11 -78 4 -58L6 -46L4 0Z"/><path stroke="#f5b448" stroke-width="3" d="M-6 -59H6M0 -42V-12"/></g><g transform="rotate(225)"><path fill="#a55529" stroke="#31182a" stroke-width="3" d="M-4 0L-6 -46L-4 -58Q-11 -78 0 -78Q11 -78 4 -58L6 -46L4 0Z"/><path stroke="#f5b448" stroke-width="3" d="M-6 -59H6M0 -42V-12"/></g><g transform="rotate(270)"><path fill="#a55529" stroke="#31182a" stroke-width="3" d="M-4 0L-6 -46L-4 -58Q-11 -78 0 -78Q11 -78 4 -58L6 -46L4 0Z"/><path stroke="#f5b448" stroke-width="3" d="M-6 -59H6M0 -42V-12"/></g><g transform="rotate(315)"><path fill="#a55529" stroke="#31182a" stroke-width="3" d="M-4 0L-6 -46L-4 -58Q-11 -78 0 -78Q11 -78 4 -58L6 -46L4 0Z"/><path stroke="#f5b448" stroke-width="3" d="M-6 -59H6M0 -42V-12"/></g>
 <circle r="48" stroke="#311625" stroke-width="18" fill="none"/>
@@ -89,7 +89,7 @@
 <circle r="52" stroke="#ffd888" stroke-width="3" fill="none"/>
 <circle r="17" fill="#582125" stroke="url(#brass)" stroke-width="6"/><circle r="8" fill="url(#brass)"/>
 </g></g>
-<defs><linearGradient id="ridgewater" gradientUnits="userSpaceOnUse" x1="0" y1="-77" x2="0" y2="27">
+<g transform="scale(1 .556)"><defs><linearGradient id="ridgewater" gradientUnits="userSpaceOnUse" x1="0" y1="-77" x2="0" y2="27">
   <stop stop-color="#50caf0"/><stop offset="1" stop-color="#0b4269"/></linearGradient>
   <g id="ridge"><path d="M0 0C45.75 1.25 78.69 -90.00 130.84 -75.00Q150.06 -71.25 156.47 -45.00Q129.02 -63.75 127.19 -33.75Q129.93 -2.50 183.00 0.00C251.50 0.70 300.82 -50.40 378.91 -42.00Q407.68 -39.90 417.27 -25.20Q376.17 -35.70 373.43 -18.90Q377.54 -1.40 457.00 0.00C491.25 0.53 515.91 -38.40 554.96 -32.00Q569.34 -30.40 574.13 -19.20Q553.59 -27.20 552.22 -14.40Q554.27 -1.07 594.00 0.00C654.75 0.95 698.49 -68.40 767.75 -57.00Q793.26 -54.15 801.76 -34.20Q765.32 -48.45 762.88 -25.65Q766.53 -1.90 837.00 0.00C889.00 0.53 926.44 -38.40 985.72 -32.00Q1007.56 -30.40 1014.84 -19.20Q983.64 -27.20 981.56 -14.40Q984.68 -1.07 1045.00 0.00C1083.75 0.83 1111.65 -60.00 1155.83 -50.00Q1172.10 -47.50 1177.53 -30.00Q1154.28 -42.50 1152.72 -22.50Q1155.05 -1.67 1200.00 0.00V300H0Z" fill="url(#ridgewater)"/><g transform="translate(0 0) scale(0.915 1.25)">
       <path fill="#91edff" opacity=".32" d="M19 16Q87 -16 111 -40Q85 -5 19 16M126 -27Q154 12 193 8Q132 13 126 -27"/>
@@ -149,14 +149,12 @@
   <g transform="translate(0 514) scale(1 0.85)"><g>
     <animateTransform attributeName="transform" type="translate" from="-1200 0" to="0 0" dur="15s" repeatCount="indefinite"/>
     <use href="#swell"/><use href="#swell" x="1200"/>
-  </g></g>
+  </g></g></g>
 <g transform="translate(345 0)">
-<animateTransform attributeName="transform" type="translate" values="243 0;957 0;957 0;243 0;243 0" keyTimes="0;.45;.5;.95;1" calcMode="spline" keySplines=".32 0 .68 1;0 0 1 1;.32 0 .68 1;0 0 1 1" dur="44s" repeatCount="indefinite"/>
-<g transform="translate(0 530)"><animateTransform attributeName="transform" type="translate" values="0 519;0 548;0 519" dur="3.7s" calcMode="spline" keyTimes="0;.5;1" keySplines=".42 0 .58 1;.42 0 .58 1" repeatCount="indefinite"/>
-<g transform="scale(.86 .735)">
+<animateTransform attributeName="transform" type="translate" from="-155 0" to="1355 0" dur="26s" repeatCount="indefinite"/>
+<g transform="translate(0 295)"><animateTransform attributeName="transform" type="translate" values="0 288;0 304;0 288" dur="3.7s" calcMode="spline" keyTimes="0;.5;1" keySplines=".42 0 .58 1;.42 0 .58 1" repeatCount="indefinite"/>
+<g transform="scale(.5 .48)">
 <g><animateTransform attributeName="transform" type="rotate" values="-9;8;-9" dur="4.6s" calcMode="spline" keyTimes="0;.5;1" keySplines=".42 0 .58 1;.42 0 .58 1" repeatCount="indefinite"/>
-<g>
-<animateTransform attributeName="transform" type="scale" values="1 1;1 1;0 1;-1 1;-1 1;0 1;1 1" keyTimes="0;.45;.475;.5;.95;.975;1" dur="44s" repeatCount="indefinite"/>
 <defs><linearGradient id="canvas" x2="0.25" y2="1"><stop stop-color="#ac7240"/><stop offset=".3" stop-color="#ffe1a2"/><stop offset=".63" stop-color="#fff3c9"/><stop offset="1" stop-color="#c0864c"/></linearGradient></defs>
 <g fill="none" stroke="#241724" stroke-width="2">
 <path d="M-194 -106L-132 -252L-24 -305L118 -233L258 -118L170 -66L118 -233L24 -85L-24 -305L-123 -86L-132 -252L-67 -84"/>
@@ -240,17 +238,8 @@
 <path d="M-192 -123v-20h101v20M-77 -85v-13H65v13" fill="none" stroke="#6a391e" stroke-width="5"/>
 <path d="M-184 -142v20" stroke="#ffca62" stroke-width="4"/><path d="M-160 -142v20" stroke="#ffca62" stroke-width="4"/><path d="M-136 -142v20" stroke="#ffca62" stroke-width="4"/><path d="M-112 -142v20" stroke="#ffca62" stroke-width="4"/>
 <path d="M-173 -18Q-21 25 133 -14" stroke="#b35d25" stroke-width="5" fill="none"/>
-</g>
-<g opacity="0">
-<animate attributeName="opacity" values="0;0;1;1;0;0;1;1;0" keyTimes="0;.457;.471;.479;.493;.957;.971;.979;1" dur="44s" repeatCount="indefinite"/>
-<path stroke="#3b2030" stroke-width="7" d="M0 -309V-32"/>
-<path d="M0 -295L-70 -216H70ZM-67 -208Q-56 -152 -79 -111Q0 -138 79 -111Q57 -172 67 -208Z" fill="url(#canvas)" stroke="#6a391e" stroke-width="4"/>
-<path d="M-72 -95Q-56 -10 0 6Q56 -10 72 -95L0 -72Z" fill="url(#oak)" stroke="#ecae55" stroke-width="5"/>
-<path d="M-64 -69L0 -47L64 -69M0 -118V2" stroke="#df9958" stroke-width="6" fill="none"/>
-<use href="#bones" transform="translate(0 -180) scale(.65)"/>
-</g>
 </g></g></g></g>
-<defs><linearGradient id="breakerwater" gradientUnits="userSpaceOnUse" x1="0" y1="-77" x2="0" y2="27">
+<g transform="scale(1 .556)"><defs><linearGradient id="breakerwater" gradientUnits="userSpaceOnUse" x1="0" y1="-77" x2="0" y2="27">
   <stop stop-color="#3bd9ff"/><stop offset="1" stop-color="#054283"/></linearGradient>
   <g id="breaker"><path d="M0 0C45.75 1.20 78.69 -86.40 130.84 -72.00Q150.06 -68.40 156.47 -43.20Q129.02 -61.20 127.19 -32.40Q129.93 -2.40 183.00 0.00C251.50 1.05 300.82 -75.60 378.91 -63.00Q407.68 -59.85 417.27 -37.80Q376.17 -53.55 373.43 -28.35Q377.54 -2.10 457.00 0.00C491.25 0.77 515.91 -55.20 554.96 -46.00Q569.34 -43.70 574.13 -27.60Q553.59 -39.10 552.22 -20.70Q554.27 -1.53 594.00 0.00C654.75 1.10 698.49 -79.20 767.75 -66.00Q793.26 -62.70 801.76 -39.60Q765.32 -56.10 762.88 -29.70Q766.53 -2.20 837.00 0.00C889.00 1.40 926.44 -100.80 985.72 -84.00Q1007.56 -79.80 1014.84 -50.40Q983.64 -71.40 981.56 -37.80Q984.68 -2.80 1045.00 0.00C1083.75 0.57 1111.65 -40.80 1155.83 -34.00Q1172.10 -32.30 1177.53 -20.40Q1154.28 -28.90 1152.72 -15.30Q1155.05 -1.13 1200.00 0.00V300H0Z" fill="url(#breakerwater)"/><g transform="translate(0 0) scale(0.915 1.2)">
       <path fill="#f0ffff" opacity=".32" d="M19 16Q87 -16 111 -40Q85 -5 19 16M126 -27Q154 12 193 8Q132 13 126 -27"/>
@@ -388,8 +377,8 @@
   <g transform="translate(0 643) scale(1 0.59)"><g>
     <animateTransform attributeName="transform" type="translate" from="-1200 0" to="0 0" dur="13s" repeatCount="indefinite"/>
     <use href="#deep"/><use href="#deep" x="1200"/>
-  </g></g>
-<defs>
+  </g></g></g>
+<g transform="translate(0 -294)"><defs>
 <g id="fish">
  <path d="M-13 0L-27 -10V10Z" fill="currentColor"><animate attributeName="d" values="M-13 0L-27 -10V10Z;M-13 0L-21 -6V6Z;M-13 0L-27 -10V10Z" dur=".45s" repeatCount="indefinite"/></path>
  <path d="M-17 0Q0 -19 19 0Q0 18 -17 0Z" fill="currentColor"/>
@@ -408,5 +397,5 @@
 <g transform="translate(510 0)" color="#a7e9ff"><animateTransform attributeName="transform" type="translate" from="-60 0" to="1410 0" dur="18s" begin="-14s" repeatCount="indefinite"/>
 <g><animateTransform attributeName="transform" type="translate" values="0 -12;0 9;0 -12" dur="2.9000000000000004s" repeatCount="indefinite"/>
 <use href="#fish"/><use href="#fish" transform="translate(-49 -16) scale(.7)"/><use href="#fish" transform="translate(-77 7) scale(.57)"/>
-</g></g></g>
+</g></g></g></g>
 </svg>

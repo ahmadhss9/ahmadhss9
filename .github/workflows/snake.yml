@@ -59,7 +59,7 @@ jobs:
           CONTRIBUTIONS: ${{ steps.calendar.outputs.result }}
         run: node sky.cjs graph
 
-      - name: Validate reef paths and build the electric eel calendar
+      - name: Validate reef paths and build the snake calendar
         run: |
           node pirate/reef/test.cjs
           node pirate/reef/build.cjs

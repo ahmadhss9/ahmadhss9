@@ -6,10 +6,10 @@ module.exports = `<defs>
 </defs>
 <rect width="1200" height="680" fill="url(#dusk)"/>
 ${Array.from({length:100},(_,i)=>`<circle cx="${(i*523)%1200}" cy="${(i*i*31+14)%325}" r="${.5+i%4*.36}" fill="#ccfaff" opacity=".66"/>`).join('')}
-<circle cx="155" cy="176" r="164" fill="url(#halo)"/>
+<g transform="translate(53 -5) scale(.67 1.2)"><circle cx="155" cy="176" r="164" fill="url(#halo)"/>
 <circle cx="155" cy="176" r="76" fill="#ddfcff"/>
 <path fill="#81c8e2" opacity=".25" d="M98 132q23 14 9 32t18 35q8 34 50 48a75 75 0 0 1-77-115"/>
-<g fill="#498cb2" opacity=".7">
+</g><g fill="#498cb2" opacity=".7">
 <animateTransform attributeName="transform" type="translate" values="-45 0;50 -7;-45 0" dur="34s" repeatCount="indefinite"/>
 <path d="M-100 203Q0 143 70 193Q113 185 136 211L307 223H-100ZM817 201Q899 180 923 163Q953 133 988 151Q1098 33 1300 111V208Z"/>
 <path d="M-150 154L271 164L-150 169M827 228L1260 215V239" opacity=".7"/>
