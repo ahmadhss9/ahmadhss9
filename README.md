@@ -6,5 +6,6 @@
 </div>
 
 <p align="center">
-  <img src="images/voyage.svg" width="100%" alt="Ahmad Hassan | Software Engineer and AI Engineer. A four-deck pirate ship sails through breaking waves past a moonlit palm island." />
+  <img src="images/voyage.svg" align="middle" width="100%" alt="Ahmad Hassan | Software Engineer and AI Engineer. A four-deck pirate ship sails through breaking waves past a moonlit palm island." /><br/>
+  <img align="middle" width="100%" src="https://raw.githubusercontent.com/ahmadhss9/ahmadhss9/output/electric-eel.svg" alt="Underwater contribution calendar with an electric eel that grows as it eats glowing pearls." />
 </p>
